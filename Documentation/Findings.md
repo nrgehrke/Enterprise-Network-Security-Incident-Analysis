@@ -88,3 +88,46 @@ Incident activity remained relatively consistent throughout the day.
 Although 1300 recorded the highest number of events, hourly differences were small and did not indicate a sustained period of elevated activity.
 
 The dataset does not demonstrate a statistically significant time-based attack pattern.
+
+## Power BI Dashboard
+
+### Dashboard Objective
+
+An interactive Power BI dashboard was developed to provide an executive-level overview of the cybersecurity incident dataset. The dashboard connects to a PostgreSQL reporting view created specifically to expose the fields required for visualization and analysis.
+
+### Key Performance Indicators
+
+The dashboard includes three primary KPIs:
+
+- **Total Incidents:** 40,000
+- **High Severity Incidents:** 13,382
+- **Average Anomaly Score:** 50.11
+
+These metrics provide a high-level summary of overall incident volume, severity, and anomaly activity.
+
+### Dashboard Visualizations
+
+The dashboard includes:
+
+- **Incidents by Attack Type** — compares incident volume across DDoS, Malware, and Intrusion events.
+- **Incidents by Severity** — displays the distribution of High, Medium, and Low severity incidents.
+- **Incidents by Protocol** — compares incident volume across ICMP, UDP, and TCP traffic.
+- **Incidents by Hour** — examines how incident volume changes throughout the day.
+
+### Interactive Filtering
+
+Network Segment and Incident Severity slicers allow users to dynamically filter the dashboard. Visuals and KPI measures respond to the selected filter context, allowing individual segments and severity levels to be investigated without modifying the underlying dataset.
+
+The High Severity Incidents measure uses DAX filter context to calculate high-severity activity while respecting dashboard selections.
+
+### Dashboard Findings
+
+The Power BI analysis reinforced the findings identified during SQL exploratory analysis:
+
+- Incident volume is distributed relatively evenly across DDoS, Malware, and Intrusion attack categories.
+- Severity levels are also closely distributed, with Medium severity representing the largest category by a small margin.
+- ICMP, UDP, and TCP traffic contain similar incident volumes.
+- Hourly incident activity fluctuates throughout the day but does not demonstrate a sustained period of unusually high activity.
+- Interactive filtering allows these patterns to be examined within individual network segments and severity levels.
+
+Because the dataset is synthetic and major categorical variables are relatively balanced, these findings should be interpreted as demonstrations of analytical and visualization techniques rather than conclusions about real-world cybersecurity activity.
