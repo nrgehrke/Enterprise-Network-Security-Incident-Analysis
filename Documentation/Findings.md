@@ -43,6 +43,25 @@ Were incidents more common during certain hours?
 
 The highest number of incidents occurred at 1300 (1:00 PM). However, incident counts remained relatively consistent throughout the day.
 
+## Operating System Analysis
+
+Which operating systems have the most recorded incidents?
+
+| Operating System / Device | Incidents |
+|---|---:|
+| Windows | 17,953 |
+| Linux | 8,840 |
+| Macintosh | 5,813 |
+| iPod | 2,656 |
+| Android | 1,620 |
+| iPhone | 1,567 |
+| iPad | 1,551 |
+
+Windows accounted for approximately 45% of all recorded incidents, followed by Linux and Macintosh.
+
+Although Windows had the most recorded incidents, there is not enough information about the number of devices running each operating system to determine which is more vulnerable.
+
+
 ## Network Segment Analysis
 
 How are incidents distributed across network segments?
@@ -78,6 +97,8 @@ The dashboard also includes filters for network segment and incident severity.
 
 ## Conclusion
 
-The data was relatively evenly distributed across attack types, severity levels, protocols, and hours of the day.
+Incidents were relatively evenly distributed across attack types, severity levels, protocols, network segments, and hours of the day. Windows accounted for the largest share of recorded incidents when comparing operating systems and devices.
 
-Although there were no major patterns in the dataset, this project allowed me to practice importing data into PostgreSQL, writing SQL queries, creating a reporting view, and building an interactive Power BI dashboard.
+I also verified the main Power BI metrics against PostgreSQL and tested the dashboard filters to make sure they worked correctly.
+
+This project allowed me to practice importing data, writing SQL queries, analyzing results, creating a reporting view, building an interactive dashboard, and validating my results.
