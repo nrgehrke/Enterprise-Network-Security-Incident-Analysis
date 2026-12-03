@@ -43,6 +43,18 @@ Were incidents more common during certain hours?
 
 The highest number of incidents occurred at 1300 (1:00 PM). However, incident counts remained relatively consistent throughout the day.
 
+## Network Segment Analysis
+
+How are incidents distributed across network segments?
+
+| Network Segment | Total Incidents | High-Severity Incidents | Average Anomaly Score |
+|---|---:|---:|---:|
+| Segment A | 13,273 | 4,444 | 50.27 |
+| Segment B | 13,319 | 4,415 | 49.96 |
+| Segment C | 13,408 | 4,523 | 50.12 |
+
+Segment C had the most total incidents and high-severity incidents. However, the differences between the three network segments were small.
+
 ## Power BI Dashboard
 
 I created an interactive Power BI dashboard using a PostgreSQL view containing the fields needed for reporting.
