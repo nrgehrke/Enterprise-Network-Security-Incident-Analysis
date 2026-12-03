@@ -1,4 +1,4 @@
--- View created for simplified Power BI manipulation
+-- Create a view with the columns needed for Power BI
 CREATE VIEW vw_security_dashboard AS
 SELECT
     event_timestamp,
@@ -13,5 +13,7 @@ SELECT
     event_hour
 FROM cyber_attacks;
 
--- Verify view was implemented correctly
-SELECT * FROM vw_security_dashboard;
+
+-- Verify the view returns the expected data
+SELECT *
+FROM vw_security_dashboard;
