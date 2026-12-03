@@ -18,9 +18,10 @@ The goal was to identify patterns in network security incidents, compare attack 
 
 - Records: 40,000
 - Columns: 34
-- File: [updated_cybersecurity_attacks.csv](Data/updated_cybersecurity_attacks.csv)
+- Likely original source: [Cyber Security Attacks - Incribo (Kaggle)](https://www.kaggle.com/datasets/teamincribo/cyber-security-attacks)
+- File used: [updated_cybersecurity_attacks.csv](Data/updated_cybersecurity_attacks.csv)
 
-This is a synthetic cybersecurity dataset used for practicing data analysis rather than evaluating real-world threats.
+This project uses a modified version of a synthetic cybersecurity dataset for practicing data analysis rather than evaluating real-world threats.
 
 ## Project Process
 
