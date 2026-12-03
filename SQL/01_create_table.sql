@@ -1,5 +1,7 @@
+-- Remove the existing table if it exists
 DROP TABLE IF EXISTS cyber_attacks;
 
+-- Create the table for the cybersecurity dataset
 CREATE TABLE cyber_attacks (
     record_id INTEGER,
     event_timestamp TIMESTAMP,
